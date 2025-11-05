@@ -1,0 +1,6 @@
+.block {
+    width: 200px;
+    height: 300px;
+    border: 2px solid blueviolet;
+    border-radius: 8px;
+}
